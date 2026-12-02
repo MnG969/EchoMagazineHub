@@ -4,7 +4,7 @@ const wrapper = document.getElementById("book-wrapper");
 const book = document.getElementById("book");
 const pageNumber = document.getElementById("page-number");
 
-const TOTAL_PAGES = 62;
+const TOTAL_PAGES = 57;
 const MIN_ZOOM = 0.6;
 const MAX_ZOOM = 2;
 
